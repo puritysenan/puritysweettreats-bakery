@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purity's Sweet Treats Bakery</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+<header class="header">
+<a class="logo" href="#home">Purity's Sweet Treats Bakery</a>
+
+<nav class="navigation" aria-label="Main navigation">
+<a href="#home">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About Us</a>
+<a href="order.html">Order</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<p class="small heading">Freshly baked with love</p>
+<h1>Sweet treats for your specil moments</h1>
+<p>
+    Beautiful cakes,cupcakes and pastries made to bring a little sweetness to every celebration.
+</p>
+<a class="button" href="menu.html">Explore Our Menu</a>
+<a class="button" href="https://www.cakecity.co.ke" target="_blank">Order From Cake City - Kenyan's Best</a>
+
+
+</div>
+
+</section>
+<section class="contact section" id="contact">
+    <div class="section-heading">
+        <p class="small-heading"> We would love to hear from you</p>
+        <h2>Contact Us</h2>
+    </div>
+
+    <p> Email: <a href="mailto:your-email@example.com"> puritysenan5@gmail.com</a></p>
+    <p>Phone: <a href="tel:+0000000000">0798509180</a></p>
+    
+    <p>Location:Ruai-Nairobi Kenya</p>
+</section>
+
+
+</main>
+
+<footer class="footer">
+    <p>©<span id="year"></span>Purity's Sweet Treats Bakery</p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("orderform").addEventListener("submit",function(event){
+        event . preventDefault();
+        document. getElementById ("formmessage").textContent =
+        "Thank you! Your order request has been filled in.Connect this form to an email service to recieve orders";
+    });
+</script>
+    
+</body>
+</html>
